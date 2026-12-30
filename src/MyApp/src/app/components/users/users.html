@@ -1,0 +1,5 @@
+<div class="row">
+  @for (user of users; track user.email) {
+    <app-app-user-card [user]="user" class="col col-md-4"></app-app-user-card>
+  }
+</div>
